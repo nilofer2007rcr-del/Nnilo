@@ -1,0 +1,6 @@
+{
+  "name": "RehabSense",
+  "description": "AI-powered physiotherapy movement detection system using real-time pose estimation, joint-angle calculation, and posture correction feedback.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
